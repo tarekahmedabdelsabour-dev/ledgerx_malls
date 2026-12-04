@@ -164,6 +164,9 @@ class MallBillingRun(Document):
 	@frappe.whitelist(methods=["POST"])
 	def submit_invoices(self):
 		self.check_permission("write")
+		_row = frappe.db.get_value(self.doctype, self.name, ['status'], as_dict=True, for_update=True)  # row lock: a double click waits, then sees the result
+		for _k, _v in (_row or {}).items():
+			self.set(_k, _v)
 		if self.status != "Invoiced":
 			frappe.throw(_("Create the invoices first"))
 		n = 0
