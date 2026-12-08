@@ -362,3 +362,6 @@ Yearly Service Charge Increase %,زيادة مصاريف الخدمات السن
 "{0}: no sales entered for {1}, so no turnover rent was calculated.",{0}: لم تُدخل مبيعات {1}، فلم يُحسب إيجار النسبة.
 {0}: turnover rent {1} left unticked because the sales are not verified.,{0}: إيجار النسبة {1} متساب غير محدد لأن المبيعات لم تُوثق.
 {0}: {1} tenants on turnover rent have not reported sales for {2}.,{0}: {1} مستأجر بنسبة لم يبلغوا عن مبيعات {2}.
+Create the invoices first,أنشئ الفواتير أولاً
+Invoice {0} could not be submitted: {1}. Nothing was submitted.,تعذر اعتماد الفاتورة {0}: {1}. لم يتم اعتماد أي شيء.
+"Prepare the run first, or it is already invoiced",جهّز الدفعة أولاً، أو أنها فُوتِرت بالفعل
