@@ -1,5 +1,5 @@
 from frappe.model.document import Document
 
 
-class CamLine(Document):
+class CAMLine(Document):
 	pass
